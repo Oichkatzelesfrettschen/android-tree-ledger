@@ -145,7 +145,7 @@
   <project name="LineageOS/android_hardware_samsung_nfc" path="hardware/samsung/nfc" revision="61bc89fa5fb6b6c3fa47f99f9aaf6cf7967fc061" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" groups="pdk" />
   <project name="LineageOS/android_hardware_st_nfc" path="hardware/st/nfc" revision="ccfd1bd89c61f2e1a2978d3336cd0f854c42a39a" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" groups="pdk" />
   <project name="LineageOS/android_kernel_configs" path="kernel/configs" revision="f7355380929911406c35861f4feb1425c5f636f4" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" groups="pdk,vts" />
-  <project name="LineageOS/android_lineage-sdk" path="lineage-sdk" revision="8c4f0c6fda7f85de486b30ce0a727bcce80a9ae1" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" />
+  <project name="android_lineage-sdk" path="lineage-sdk" remote="oich-ledger" revision="f0713d627a4a65fa2fab84f3b18d217ff0bab920" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
   <project name="LineageOS/android_packages_apps_AudioFX" path="packages/apps/AudioFX" revision="94275d69b285153ca58b1da1794a4fc7d67081b7" upstream="refs/heads/lineage-22.2" />
   <project name="LineageOS/android_packages_apps_Backgrounds" path="packages/apps/Backgrounds" revision="fcaf55640f97606997576d33bdaa1d2fc0e849bb" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" />
   <project name="LineageOS/android_packages_apps_Camelot" path="packages/apps/Camelot" revision="53be56582fa04549641053f44cf3199173944744" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" />
@@ -175,7 +175,7 @@
   <project name="LineageOS/android_packages_apps_Profiles" path="packages/apps/Profiles" revision="10bf067387c5503ca930b82d23e6c1bb7adb772b" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" />
   <project name="LineageOS/android_packages_apps_Recorder" path="packages/apps/Recorder" revision="ae3c62e28bfdd8db81ed8839f104582251dee036" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" />
   <project name="LineageOS/android_packages_apps_Seedvault" path="packages/apps/Seedvault" revision="62e13bbabfb97eea45595bc992586de8e11a03ce" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" />
-  <project name="LineageOS/android_packages_apps_Settings" path="packages/apps/Settings" revision="a04dfa1c5ead9d78263ca21eaa79923bf65137ed" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" groups="pdk-cw-tvc,pdk-fs" />
+  <project name="android_packages_apps_Settings" path="packages/apps/Settings" remote="oich-ledger" revision="083bb8dd23026ad9484d7dab42f02dab8c3b6bf3" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna,pdk-cw-tvc,pdk-fs" />
   <project name="LineageOS/android_packages_apps_SettingsIntelligence" path="packages/apps/SettingsIntelligence" revision="1f38a8d0a1897cc62c3a608d5fd146c64b87fbe5" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" groups="pdk-fs" />
   <project name="LineageOS/android_packages_apps_SetupWizard" path="packages/apps/SetupWizard" revision="a064c564fb6c7e7f82d32fb06bf34c2ca2e24baa" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" />
   <project name="LineageOS/android_packages_apps_SimpleDeviceConfig" path="packages/apps/SimpleDeviceConfig" revision="82d31b18dd2550e05f89248f128cb571eecc863a" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" />
@@ -308,7 +308,7 @@
   <project name="Oichkatzelesfrettschen/android_external_protobuf" path="external/protobuf" remote="gh" revision="41387ee72be8ea6cec692d968a2f6850f5101c0f" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="local::tuna,pdk,sysui-studio" />
   <project name="Oichkatzelesfrettschen/android_external_tensorflow" path="external/tensorflow" remote="gh" revision="fcd6eaaf41e987cca410fe22e623e1e8017e0cff" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="local::tuna,pdk" />
   <project name="android_frameworks_av" path="frameworks/av" remote="oich-ledger" revision="d8d0dd1220817d1318876707527f747c1c07aef9" upstream="refs/heads/dev/m8/lineage-22.2" groups="local::tuna,pdk" />
-  <project name="android_frameworks_base" path="frameworks/base" remote="oich-ledger" revision="09fab5c2f4a7e450a142c149140ce2a7ab4f015a" upstream="refs/heads/dev/m8/lineage-22.2" groups="local::tuna,pdk-cw-fs,pdk-fs,sysui-studio" />
+  <project name="android_frameworks_base" path="frameworks/base" remote="oich-ledger" revision="a1381f30fc7014e565040431cfc20d9437dcddc0" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna,pdk-cw-fs,pdk-fs,sysui-studio" />
   <project name="android_frameworks_native" path="frameworks/native" remote="oich-ledger" revision="e82f244ef175dc34345f40d05f878a9192d54290" upstream="refs/heads/topic/shared/lineage-22.2/gles-renderengine-select" groups="local::tuna,pdk" />
   <project name="android_hardware_interfaces" path="hardware/interfaces" remote="oich-ledger" revision="7bf40a2c2d8a98a92aea5cdb84205cdb7b4cf6a1" upstream="refs/heads/topic/tuna/lineage-22.2/hwc2on1-client-target" groups="local::tuna,pdk,sysui-studio" />
   <project name="Oichkatzelesfrettschen/android_hardware_lineage_interfaces" path="hardware/lineage/interfaces" remote="gh" revision="6d0f53225d2bbb151ef4bd0fc85adbdc573867cd" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="local::tuna" />
@@ -1195,10 +1195,10 @@
   <project name="trusty/vendor/google/aosp" remote="aosp" revision="02deab114b76b93c3f9ac6bb2b2abc1949808a57" upstream="refs/tags/android-15.0.0_r32" dest-branch="refs/tags/android-15.0.0_r32" groups="pdk,trusty">
     <copyfile src="lk_inc.mk" dest="lk_inc.mk" />
   </project>
-  <project name="android_device_samsung_tuna" path="device/samsung/tuna" remote="oich-ledger" revision="afc2bc477b54c058c71ce49d4ebd4476afd12eff" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
-  <project name="android_device_samsung_maguro" path="device/samsung/maguro" remote="oich-ledger" revision="fa9ff4b31bdc1e8ef7d5c758d0daf6382870c2c4" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
-  <project name="android_hardware_ti_omap4" path="hardware/ti/omap4" remote="oich-ledger" revision="090f7e62f0c7cb216d9ad082aa439bfe51113d25" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
+  <project name="android_device_samsung_tuna" path="device/samsung/tuna" remote="oich-ledger" revision="60251febf844d85375abb6ad5874ae7e9d253130" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
+  <project name="android_device_samsung_maguro" path="device/samsung/maguro" remote="oich-ledger" revision="9931c4ede857ffdd7e2d695e3bb4b298783e621a" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
+  <project name="android_hardware_ti_omap4" path="hardware/ti/omap4" remote="oich-ledger" revision="603007f75edc78daf8d8b1ecf47d4e4694556610" upstream="refs/heads/fix/omx-camera-init-free-order" groups="local::tuna" />
   <project name="android_external_jhead" path="external/jhead" remote="oich" revision="27ecb75f03f8a6c1b1a2f2ff240e918d2cb78754" upstream="lineage-18.1" groups="local::tuna" />
-  <project name="kernel_omap" path="kernel/samsung/tuna" remote="oich" revision="2297e985744f9a05107f3608f6193c5c4f7d8554" upstream="topic/tuna/lineage-22.2/ebpf" groups="local::tuna" clone-depth="1" />
+  <project name="kernel_omap" path="kernel/samsung/tuna" remote="oich" revision="99deb513e5691580d7660efe661a27df69f29950" upstream="test/tuna-k34-22.2-daily" groups="local::tuna" clone-depth="1" />
   <contactinfo bugurl="go/repo-bug" />
 </manifest>
