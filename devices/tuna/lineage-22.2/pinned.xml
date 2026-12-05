@@ -71,7 +71,7 @@
   <project name="LineageOS/android_external_robolectric" path="external/robolectric" revision="21f1013df8359588d4ac16d1d51df5ed3c69fdc7" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
   <project name="LineageOS/android_external_rsync" path="external/rsync" revision="6a2e628ca95b172243abfdad1e86b88fb895fb3f" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" />
   <project name="LineageOS/android_external_setupcompat" path="external/setupcompat" revision="22627a8f7c98d3450913ce648e65c74eb7efbd3f" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" groups="pdk,sysui-studio" />
-  <project name="LineageOS/android_external_skia" path="external/skia" revision="62ba81acfe53113740e0abe01f3976db400847ac" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" groups="pdk,qcom_msm8x26" />
+  <project name="android_external_skia" path="external/skia" remote="oich-ledger" revision="d4f8e1661a2d5189e94c6ad1c81ed687ecc89d92" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna,pdk,qcom_msm8x26" />
   <project name="LineageOS/android_external_sqlite" path="external/sqlite" revision="b6de9d89b233abcc04b69612820b5db063c62599" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" groups="pdk" />
   <project name="LineageOS/android_external_tinycompress" path="external/tinycompress" revision="0e892b8d02c6f43833e1b3ca4cf994caa44705fb" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" groups="pdk" />
   <project name="LineageOS/android_external_unrar" path="external/unrar" revision="140cfb9e8fc984cab5060cd09983e6d33a2fae41" upstream="refs/heads/lineage-22.2" dest-branch="refs/heads/lineage-22.2" />
@@ -308,7 +308,7 @@
   <project name="Oichkatzelesfrettschen/android_external_protobuf" path="external/protobuf" remote="gh" revision="41387ee72be8ea6cec692d968a2f6850f5101c0f" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="local::tuna,pdk,sysui-studio" />
   <project name="Oichkatzelesfrettschen/android_external_tensorflow" path="external/tensorflow" remote="gh" revision="fcd6eaaf41e987cca410fe22e623e1e8017e0cff" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="local::tuna,pdk" />
   <project name="android_frameworks_av" path="frameworks/av" remote="oich-ledger" revision="f0a90efee7df93ada7847b387be53dd0d223a912" upstream="refs/heads/dev/m8/lineage-22.2" groups="local::tuna,pdk" />
-  <project name="android_frameworks_base" path="frameworks/base" remote="oich-ledger" revision="e2147bb77d5936fce58e03238724f71cb033321c" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna,pdk-cw-fs,pdk-fs,sysui-studio" />
+  <project name="android_frameworks_base" path="frameworks/base" remote="oich-ledger" revision="abfe5b506a7b7c274e9157f07d864dd91a24d5bc" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna,pdk-cw-fs,pdk-fs,sysui-studio" />
   <project name="android_frameworks_native" path="frameworks/native" remote="oich-ledger" revision="e82f244ef175dc34345f40d05f878a9192d54290" upstream="refs/heads/topic/shared/lineage-22.2/gles-renderengine-select" groups="local::tuna,pdk" />
   <project name="android_hardware_interfaces" path="hardware/interfaces" remote="oich-ledger" revision="7bf40a2c2d8a98a92aea5cdb84205cdb7b4cf6a1" upstream="refs/heads/topic/tuna/lineage-22.2/hwc2on1-client-target" groups="local::tuna,pdk,sysui-studio" />
   <project name="Oichkatzelesfrettschen/android_hardware_lineage_interfaces" path="hardware/lineage/interfaces" remote="gh" revision="6d0f53225d2bbb151ef4bd0fc85adbdc573867cd" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="local::tuna" />
@@ -341,7 +341,7 @@
   <project name="Oichkatzelesfrettschen/android_packages_apps_Aperture" path="packages/apps/Aperture" remote="gh" revision="e099fa023c470b806b1dce8cc5093820a7de4106" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="local::tuna" />
   <project name="Oichkatzelesfrettschen/android_packages_apps_Nfc" path="packages/apps/Nfc" remote="gh" revision="4b78e8cd9aa7bc42d6123795564cc08b4df3050e" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="apps_nfc,local::tuna,pdk-cw-fs,pdk-fs" />
   <project name="Oichkatzelesfrettschen/android_packages_services_BuiltInPrintService" path="packages/services/BuiltInPrintService" remote="gh" revision="0d13d32ae4543eeba2b0b42a846c97bdc9fbcc2c" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="local::tuna,pdk-cw-fs,pdk-fs" />
-  <project name="Oichkatzelesfrettschen/android_system_core" path="system/core" remote="gh" revision="6a9aec171aebdeaf3a362bbe5229276e7088a09b" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="local::tuna,pdk" />
+  <project name="Oichkatzelesfrettschen/android_system_core" path="system/core" remote="gh" revision="e4739494d428528ffd4d9e01335891e099388387" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="local::tuna,pdk" />
   <project name="Oichkatzelesfrettschen/android_system_keymaster" path="system/keymaster" remote="gh" revision="5520346d2f01223cc6db24ed30688b6241702f94" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="local::tuna,pdk" />
   <project name="android_system_memory_lmkd" path="system/memory/lmkd" remote="oich-ledger" revision="0dcb0e69a14f5f7a383223d28bbfdf250682b73d" upstream="refs/heads/dev/m8/lineage-22.2" groups="local::tuna,pdk" />
   <project name="Oichkatzelesfrettschen/android_system_netd" path="system/netd" remote="gh" revision="da18b16b84dc7643a9d43fc825423a92fc797c02" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="local::tuna,pdk" />
@@ -1197,7 +1197,7 @@
   </project>
   <project name="android_device_samsung_tuna" path="device/samsung/tuna" remote="oich-ledger" revision="004e97c633b2b758d130e2f0578e99f368d8ea39" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
   <project name="android_device_samsung_maguro" path="device/samsung/maguro" remote="oich-ledger" revision="9931c4ede857ffdd7e2d695e3bb4b298783e621a" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
-  <project name="android_hardware_ti_omap4" path="hardware/ti/omap4" remote="oich-ledger" revision="d3a1b3927345c79419a7ba221807a96fdc849795" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
+  <project name="android_hardware_ti_omap4" path="hardware/ti/omap4" remote="oich-ledger" revision="75774e3fcb4ddd13b78212fbcfb974d7e64bd51b" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
   <project name="android_external_jhead" path="external/jhead" remote="oich" revision="27ecb75f03f8a6c1b1a2f2ff240e918d2cb78754" upstream="lineage-18.1" groups="local::tuna" />
   <project name="kernel_omap" path="kernel/samsung/tuna" remote="oich" revision="146ed77ded7ef65276aa1841ff1771af6943d112" upstream="test/tuna-k34-22.2-daily" groups="local::tuna" clone-depth="1" />
   <contactinfo bugurl="go/repo-bug" />
