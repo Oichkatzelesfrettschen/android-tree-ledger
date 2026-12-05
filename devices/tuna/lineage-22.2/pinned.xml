@@ -1199,6 +1199,6 @@
   <project name="android_device_samsung_maguro" path="device/samsung/maguro" remote="oich-ledger" revision="9931c4ede857ffdd7e2d695e3bb4b298783e621a" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
   <project name="android_hardware_ti_omap4" path="hardware/ti/omap4" remote="oich-ledger" revision="d3a1b3927345c79419a7ba221807a96fdc849795" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
   <project name="android_external_jhead" path="external/jhead" remote="oich" revision="27ecb75f03f8a6c1b1a2f2ff240e918d2cb78754" upstream="lineage-18.1" groups="local::tuna" />
-  <project name="kernel_omap" path="kernel/samsung/tuna" remote="oich" revision="303bad87ebfeb9ffe7513f15423267265f0776d9" upstream="test/tuna-k34-22.2-daily" groups="local::tuna" clone-depth="1" />
+  <project name="kernel_omap" path="kernel/samsung/tuna" remote="oich" revision="146ed77ded7ef65276aa1841ff1771af6943d112" upstream="test/tuna-k34-22.2-daily" groups="local::tuna" clone-depth="1" />
   <contactinfo bugurl="go/repo-bug" />
 </manifest>

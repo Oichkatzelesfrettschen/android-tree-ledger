@@ -750,7 +750,7 @@ PASS-tip	kernel/prebuilts/common-modules/virtual-device/mainline/arm64	https://a
 PASS-tip	kernel/prebuilts/common-modules/virtual-device/mainline/x86-64	https://android.googlesource.com/kernel/prebuilts/common-modules/virtual-device/mainline/x86-64	refs/tags/android-15.0.0_r32	8686f19c255c36095c0dcf087901a5a8f7a00750
 PASS-tip	kernel/prebuilts/mainline/arm64	https://android.googlesource.com/kernel/prebuilts/mainline/arm64	refs/tags/android-15.0.0_r32	49cdfc22db6be7a55ae951e522d5ecadf6293a90
 PASS-tip	kernel/prebuilts/mainline/x86_64	https://android.googlesource.com/kernel/prebuilts/mainline/x86-64	refs/tags/android-15.0.0_r32	51a4241eb8c63ce034bfcd798d8dff8eaa8325d0
-PASS-tip	kernel/samsung/tuna	https://github.com/Oichkatzelesfrettschen/kernel_omap	refs/heads/test/tuna-k34-22.2-daily	303bad87ebfeb9ffe7513f15423267265f0776d9
+PASS-tip	kernel/samsung/tuna	https://github.com/Oichkatzelesfrettschen/kernel_omap	refs/heads/test/tuna-k34-22.2-daily	146ed77ded7ef65276aa1841ff1771af6943d112
 PASS-tip	kernel/tests	https://android.googlesource.com/kernel/tests	refs/tags/android-15.0.0_r32	2f2c4c7ab4226c71756b9c31670392fdd6887c4f
 PASS-tip	libcore	https://android.googlesource.com/platform/libcore	refs/tags/android-15.0.0_r32	89a6322812dc8573315e60046e7959c50dad91d4
 PASS-tip	libnativehelper	https://android.googlesource.com/platform/libnativehelper	refs/tags/android-15.0.0_r32	0797b24ee566c78eb48500180cb4bf71f81c8aab
