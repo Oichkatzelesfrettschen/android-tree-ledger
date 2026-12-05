@@ -1,11 +1,13 @@
 source_tree	path	source_ref	owner_repository	pushed_ref	sha	verified
-tuna/lineage-22.2	device/samsung/tuna	HEAD	Oichkatzelesfrettschen/android_device_samsung_tuna	dev/tuna/lineage-22.2	60251febf844d85375abb6ad5874ae7e9d253130	ls-remote tip
+tuna/lineage-22.2	device/samsung/tuna	HEAD	Oichkatzelesfrettschen/android_device_samsung_tuna	dev/tuna/lineage-22.2	004e97c633b2b758d130e2f0578e99f368d8ea39	ls-remote tip
 tuna/lineage-22.2	device/samsung/maguro	HEAD	Oichkatzelesfrettschen/android_device_samsung_maguro	dev/tuna/lineage-22.2	9931c4ede857ffdd7e2d695e3bb4b298783e621a	ls-remote tip
-tuna/lineage-22.2	hardware/ti/omap4	HEAD	Oichkatzelesfrettschen/android_hardware_ti_omap4	fix/omx-camera-init-free-order	603007f75edc78daf8d8b1ecf47d4e4694556610	ls-remote tip
+tuna/lineage-22.2	hardware/ti/omap4	HEAD	Oichkatzelesfrettschen/android_hardware_ti_omap4	dev/tuna/lineage-22.2	d3a1b3927345c79419a7ba221807a96fdc849795	ls-remote tip
 tuna/lineage-22.2	frameworks/native	topic/shared/lineage-22.2/gles-renderengine-select	Oichkatzelesfrettschen/android_frameworks_native	topic/shared/lineage-22.2/gles-renderengine-select	e82f244ef175dc34345f40d05f878a9192d54290	ls-remote tip
 tuna/lineage-22.2	hardware/interfaces	topic/tuna/lineage-22.2/hwc2on1-client-target	Oichkatzelesfrettschen/android_hardware_interfaces	topic/tuna/lineage-22.2/hwc2on1-client-target	7bf40a2c2d8a98a92aea5cdb84205cdb7b4cf6a1	ls-remote tip
 tuna/lineage-22.2	system/sepolicy	topic/tuna/lineage-22.2/textrel-vendor-execmod	Oichkatzelesfrettschen/android_system_sepolicy	topic/tuna/lineage-22.2/textrel-vendor-execmod	10f5d6223fa9285ddc8959e72ef3ea806fe9c5ca	ls-remote tip
-tuna/lineage-22.2	kernel/samsung/tuna	test/tuna-k34-22.2-daily	Oichkatzelesfrettschen/kernel_omap	test/tuna-k34-22.2-daily	99deb513e5691580d7660efe661a27df69f29950	ls-remote tip
-tuna/lineage-22.2	frameworks/base	HEAD	Oichkatzelesfrettschen/android_frameworks_base	dev/tuna/lineage-22.2	a1381f30fc7014e565040431cfc20d9437dcddc0	ls-remote tip
+tuna/lineage-22.2	kernel/samsung/tuna	test/tuna-k34-22.2-daily	Oichkatzelesfrettschen/kernel_omap	test/tuna-k34-22.2-daily	146ed77ded7ef65276aa1841ff1771af6943d112	ls-remote tip
+tuna/lineage-22.2	frameworks/base	HEAD	Oichkatzelesfrettschen/android_frameworks_base	dev/tuna/lineage-22.2	e2147bb77d5936fce58e03238724f71cb033321c	ls-remote tip
+tuna/lineage-22.2	frameworks/av	HEAD	Oichkatzelesfrettschen/android_frameworks_av	dev/m8/lineage-22.2	f0a90efee7df93ada7847b387be53dd0d223a912	ls-remote tip
 tuna/lineage-22.2	lineage-sdk	HEAD	Oichkatzelesfrettschen/android_lineage-sdk	dev/tuna/lineage-22.2	f0713d627a4a65fa2fab84f3b18d217ff0bab920	ls-remote tip
 tuna/lineage-22.2	packages/apps/Settings	HEAD	Oichkatzelesfrettschen/android_packages_apps_Settings	dev/tuna/lineage-22.2	083bb8dd23026ad9484d7dab42f02dab8c3b6bf3	ls-remote tip
+tuna/lineage-22.2	hardware/broadcom/wlan	HEAD	Oichkatzelesfrettschen/android_hardware_broadcom_wlan	dev/tuna/lineage-22.2	d12168da795315acdc73b3334c2047bdae8cfb5e	ls-remote tip

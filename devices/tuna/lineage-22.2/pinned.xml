@@ -307,8 +307,8 @@
   <project name="Oichkatzelesfrettschen/android_external_perfetto" path="external/perfetto" remote="gh" revision="7d963b258cae97c82773e7eafcf7e46ccd04321d" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="local::tuna,pdk,sysui-studio" />
   <project name="Oichkatzelesfrettschen/android_external_protobuf" path="external/protobuf" remote="gh" revision="41387ee72be8ea6cec692d968a2f6850f5101c0f" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="local::tuna,pdk,sysui-studio" />
   <project name="Oichkatzelesfrettschen/android_external_tensorflow" path="external/tensorflow" remote="gh" revision="fcd6eaaf41e987cca410fe22e623e1e8017e0cff" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="local::tuna,pdk" />
-  <project name="android_frameworks_av" path="frameworks/av" remote="oich-ledger" revision="d8d0dd1220817d1318876707527f747c1c07aef9" upstream="refs/heads/dev/m8/lineage-22.2" groups="local::tuna,pdk" />
-  <project name="android_frameworks_base" path="frameworks/base" remote="oich-ledger" revision="a1381f30fc7014e565040431cfc20d9437dcddc0" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna,pdk-cw-fs,pdk-fs,sysui-studio" />
+  <project name="android_frameworks_av" path="frameworks/av" remote="oich-ledger" revision="f0a90efee7df93ada7847b387be53dd0d223a912" upstream="refs/heads/dev/m8/lineage-22.2" groups="local::tuna,pdk" />
+  <project name="android_frameworks_base" path="frameworks/base" remote="oich-ledger" revision="e2147bb77d5936fce58e03238724f71cb033321c" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna,pdk-cw-fs,pdk-fs,sysui-studio" />
   <project name="android_frameworks_native" path="frameworks/native" remote="oich-ledger" revision="e82f244ef175dc34345f40d05f878a9192d54290" upstream="refs/heads/topic/shared/lineage-22.2/gles-renderengine-select" groups="local::tuna,pdk" />
   <project name="android_hardware_interfaces" path="hardware/interfaces" remote="oich-ledger" revision="7bf40a2c2d8a98a92aea5cdb84205cdb7b4cf6a1" upstream="refs/heads/topic/tuna/lineage-22.2/hwc2on1-client-target" groups="local::tuna,pdk,sysui-studio" />
   <project name="Oichkatzelesfrettschen/android_hardware_lineage_interfaces" path="hardware/lineage/interfaces" remote="gh" revision="6d0f53225d2bbb151ef4bd0fc85adbdc573867cd" upstream="lineage-22.2" dest-branch="lineage-22.2" groups="local::tuna" />
@@ -912,7 +912,7 @@
   <project name="platform/frameworks/proto_logging" path="frameworks/proto_logging" remote="aosp" revision="64c55175f22a2714b5ba1250098ad9bbc12ec7cd" upstream="refs/tags/android-15.0.0_r32" dest-branch="refs/tags/android-15.0.0_r32" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
   <project name="platform/frameworks/rs" path="frameworks/rs" remote="aosp" revision="e1eccf28f96817838ad6867f7f39d2351ec11f56" upstream="refs/tags/android-15.0.0_r32" dest-branch="refs/tags/android-15.0.0_r32" groups="pdk" />
   <project name="platform/frameworks/wilhelm" path="frameworks/wilhelm" remote="aosp" revision="bebae9c0e76121f8312ccb50385c080b3a0b023c" upstream="refs/tags/android-15.0.0_r32" dest-branch="refs/tags/android-15.0.0_r32" groups="pdk-cw-fs,pdk-fs" />
-  <project name="platform/hardware/broadcom/wlan" path="hardware/broadcom/wlan" remote="aosp" revision="f02ad0aae51350bcf45b7b8dae40a1a1e386d4f5" upstream="refs/tags/android-15.0.0_r32" dest-branch="refs/tags/android-15.0.0_r32" groups="broadcom_wlan,pdk" />
+  <project name="android_hardware_broadcom_wlan" path="hardware/broadcom/wlan" remote="oich-ledger" revision="d12168da795315acdc73b3334c2047bdae8cfb5e" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna,pdk" />
   <project name="platform/hardware/google/aemu" path="hardware/google/aemu" remote="aosp" revision="74d788955a0db11838a60b1d0dceb4cfcdd1b5e4" upstream="refs/tags/android-15.0.0_r32" dest-branch="refs/tags/android-15.0.0_r32" groups="pdk" />
   <project name="platform/hardware/google/apf" path="hardware/google/apf" remote="aosp" revision="9a7da6b9305430dc2b223bbaf0bee91b001a7860" upstream="refs/tags/android-15.0.0_r32" dest-branch="refs/tags/android-15.0.0_r32" groups="pdk" />
   <project name="platform/hardware/google/av" path="hardware/google/av" remote="aosp" revision="204512115ab1a83742e9969d345140eb45e5a86b" upstream="refs/tags/android-15.0.0_r32" dest-branch="refs/tags/android-15.0.0_r32" groups="pdk" />
@@ -1195,10 +1195,10 @@
   <project name="trusty/vendor/google/aosp" remote="aosp" revision="02deab114b76b93c3f9ac6bb2b2abc1949808a57" upstream="refs/tags/android-15.0.0_r32" dest-branch="refs/tags/android-15.0.0_r32" groups="pdk,trusty">
     <copyfile src="lk_inc.mk" dest="lk_inc.mk" />
   </project>
-  <project name="android_device_samsung_tuna" path="device/samsung/tuna" remote="oich-ledger" revision="60251febf844d85375abb6ad5874ae7e9d253130" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
+  <project name="android_device_samsung_tuna" path="device/samsung/tuna" remote="oich-ledger" revision="004e97c633b2b758d130e2f0578e99f368d8ea39" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
   <project name="android_device_samsung_maguro" path="device/samsung/maguro" remote="oich-ledger" revision="9931c4ede857ffdd7e2d695e3bb4b298783e621a" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
-  <project name="android_hardware_ti_omap4" path="hardware/ti/omap4" remote="oich-ledger" revision="603007f75edc78daf8d8b1ecf47d4e4694556610" upstream="refs/heads/fix/omx-camera-init-free-order" groups="local::tuna" />
+  <project name="android_hardware_ti_omap4" path="hardware/ti/omap4" remote="oich-ledger" revision="d3a1b3927345c79419a7ba221807a96fdc849795" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
   <project name="android_external_jhead" path="external/jhead" remote="oich" revision="27ecb75f03f8a6c1b1a2f2ff240e918d2cb78754" upstream="lineage-18.1" groups="local::tuna" />
-  <project name="kernel_omap" path="kernel/samsung/tuna" remote="oich" revision="99deb513e5691580d7660efe661a27df69f29950" upstream="test/tuna-k34-22.2-daily" groups="local::tuna" clone-depth="1" />
+  <project name="kernel_omap" path="kernel/samsung/tuna" remote="oich" revision="146ed77ded7ef65276aa1841ff1771af6943d112" upstream="test/tuna-k34-22.2-daily" groups="local::tuna" clone-depth="1" />
   <contactinfo bugurl="go/repo-bug" />
 </manifest>

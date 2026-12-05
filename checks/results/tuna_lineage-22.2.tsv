@@ -45,7 +45,7 @@ PASS-tip	device/qcom/sepolicy_vndr/sm8650	https://github.com/LineageOS/android_d
 PASS-tip	device/qcom/sepolicy_vndr/sm8750	https://github.com/LineageOS/android_device_qcom_sepolicy_vndr	refs/heads/lineage-22.2-caf-sm8750	29adc09bb0c089d0441a24e07aa4e3a97a0ad2e0
 PASS-tip	device/sample	https://android.googlesource.com/device/sample	refs/tags/android-15.0.0_r32	c73d2a9548bdf9b8681aeb4f83c479fa5d880dd4
 PASS-tip	device/samsung/maguro	https://github.com/Oichkatzelesfrettschen/android_device_samsung_maguro	refs/heads/dev/tuna/lineage-22.2	9931c4ede857ffdd7e2d695e3bb4b298783e621a
-PASS-tip	device/samsung/tuna	https://github.com/Oichkatzelesfrettschen/android_device_samsung_tuna	refs/heads/dev/tuna/lineage-22.2	60251febf844d85375abb6ad5874ae7e9d253130
+PASS-tip	device/samsung/tuna	https://github.com/Oichkatzelesfrettschen/android_device_samsung_tuna	refs/heads/dev/tuna/lineage-22.2	004e97c633b2b758d130e2f0578e99f368d8ea39
 PASS-tip	external/aac	https://android.googlesource.com/platform/external/aac	refs/tags/android-15.0.0_r32	e54365361535b070c2db7374cec45c159c7d0e7a
 PASS-tip	external/abseil-cpp	https://android.googlesource.com/platform/external/abseil-cpp	refs/tags/android-15.0.0_r32	9356374a3709195abf420251b3e825997ff56c0f
 PASS-tip	external/accessibility-test-framework	https://android.googlesource.com/platform/external/accessibility-test-framework	refs/tags/android-15.0.0_r32	24652f07b1b5a5b18a8d655a3a5543bcf39b475e
@@ -592,8 +592,8 @@ PASS-tip	external/zopfli	https://android.googlesource.com/platform/external/zopf
 PASS-tip	external/zstd	https://github.com/LineageOS/android_external_zstd	refs/heads/lineage-22.2	f7dc0bcbe980ca11813a9010197f3a23243bdaaf
 PASS-tip	external/zucchini	https://android.googlesource.com/platform/external/zucchini	refs/tags/android-15.0.0_r32	a03ca8b91e029cd15055c20c78c2e087c84792e4
 PASS-tip	external/zxing	https://android.googlesource.com/platform/external/zxing	refs/tags/android-15.0.0_r32	513427e33d61bc67fc40bc261642ac0b2a686b45
-PASS-tip	frameworks/av	https://github.com/Oichkatzelesfrettschen/android_frameworks_av	refs/heads/dev/m8/lineage-22.2	d8d0dd1220817d1318876707527f747c1c07aef9
-PASS-tip	frameworks/base	https://github.com/Oichkatzelesfrettschen/android_frameworks_base	refs/heads/dev/tuna/lineage-22.2	a1381f30fc7014e565040431cfc20d9437dcddc0
+PASS-tip	frameworks/av	https://github.com/Oichkatzelesfrettschen/android_frameworks_av	refs/heads/dev/m8/lineage-22.2	f0a90efee7df93ada7847b387be53dd0d223a912
+PASS-tip	frameworks/base	https://github.com/Oichkatzelesfrettschen/android_frameworks_base	refs/heads/dev/tuna/lineage-22.2	e2147bb77d5936fce58e03238724f71cb033321c
 PASS-tip	frameworks/compile/libbcc	https://android.googlesource.com/platform/frameworks/compile/libbcc	refs/tags/android-15.0.0_r32	1eedafc5cabf3c5c7a45145bbb3d3dcc83ef94c7
 PASS-tip	frameworks/compile/mclinker	https://android.googlesource.com/platform/frameworks/compile/mclinker	refs/tags/android-15.0.0_r32	c1e57f3e06eb25292cbfa05255d4f922df5ce6c7
 PASS-tip	frameworks/compile/slang	https://android.googlesource.com/platform/frameworks/compile/slang	refs/tags/android-15.0.0_r32	2e9eaf2f4d7a0b70e8222b32ca7e7b47221cbddb
@@ -629,7 +629,7 @@ PASS-tip	frameworks/proto_logging	https://android.googlesource.com/platform/fram
 PASS-tip	frameworks/rs	https://android.googlesource.com/platform/frameworks/rs	refs/tags/android-15.0.0_r32	e1eccf28f96817838ad6867f7f39d2351ec11f56
 PASS-tip	frameworks/wilhelm	https://android.googlesource.com/platform/frameworks/wilhelm	refs/tags/android-15.0.0_r32	bebae9c0e76121f8312ccb50385c080b3a0b023c
 PASS-tip	hardware/broadcom/libbt	https://github.com/LineageOS/android_hardware_broadcom_libbt	refs/heads/lineage-22.2	39a0c50ccf1e31ab85730027a3ec9c7aebd304c5
-PASS-tip	hardware/broadcom/wlan	https://android.googlesource.com/platform/hardware/broadcom/wlan	refs/tags/android-15.0.0_r32	f02ad0aae51350bcf45b7b8dae40a1a1e386d4f5
+PASS-tip	hardware/broadcom/wlan	https://github.com/Oichkatzelesfrettschen/android_hardware_broadcom_wlan	refs/heads/dev/tuna/lineage-22.2	d12168da795315acdc73b3334c2047bdae8cfb5e
 PASS-tip	hardware/google/aemu	https://android.googlesource.com/platform/hardware/google/aemu	refs/tags/android-15.0.0_r32	74d788955a0db11838a60b1d0dceb4cfcdd1b5e4
 PASS-tip	hardware/google/apf	https://android.googlesource.com/platform/hardware/google/apf	refs/tags/android-15.0.0_r32	9a7da6b9305430dc2b223bbaf0bee91b001a7860
 PASS-tip	hardware/google/av	https://android.googlesource.com/platform/hardware/google/av	refs/tags/android-15.0.0_r32	204512115ab1a83742e9969d345140eb45e5a86b
@@ -736,7 +736,7 @@ PASS-tip	hardware/st/secure_element	https://android.googlesource.com/platform/ha
 PASS-tip	hardware/st/secure_element2	https://android.googlesource.com/platform/hardware/st/secure_element2	refs/tags/android-15.0.0_r32	22b811b7a29d0e94e22bfcf407e3c04f07685c2f
 PASS-tip	hardware/synaptics/wlan	https://android.googlesource.com/platform/hardware/synaptics/wlan	refs/tags/android-15.0.0_r32	0c4eda443ab558916128318216e0e7a442878505
 PASS-tip	hardware/ti/am57x	https://android.googlesource.com/platform/hardware/ti/am57x	refs/tags/android-15.0.0_r32	051ca1565ae8fb7e8e23f0dbcd94460f5a9ad522
-PASS-tip	hardware/ti/omap4	https://github.com/Oichkatzelesfrettschen/android_hardware_ti_omap4	refs/heads/fix/omx-camera-init-free-order	603007f75edc78daf8d8b1ecf47d4e4694556610
+PASS-tip	hardware/ti/omap4	https://github.com/Oichkatzelesfrettschen/android_hardware_ti_omap4	refs/heads/dev/tuna/lineage-22.2	d3a1b3927345c79419a7ba221807a96fdc849795
 PASS-tip	kernel/configs	https://github.com/LineageOS/android_kernel_configs	refs/heads/lineage-22.2	f7355380929911406c35861f4feb1425c5f636f4
 PASS-tip	kernel/prebuilts/6.1/arm64	https://android.googlesource.com/kernel/prebuilts/6.1/arm64	refs/tags/android-15.0.0_r32	45f90b2e34f6cbc8a6c0c87c292e0b9d8873d20d
 PASS-tip	kernel/prebuilts/6.1/x86_64	https://android.googlesource.com/kernel/prebuilts/6.1/x86-64	refs/tags/android-15.0.0_r32	4d8767b0c0e4270d144369f9337dee58b85404ef
@@ -750,7 +750,7 @@ PASS-tip	kernel/prebuilts/common-modules/virtual-device/mainline/arm64	https://a
 PASS-tip	kernel/prebuilts/common-modules/virtual-device/mainline/x86-64	https://android.googlesource.com/kernel/prebuilts/common-modules/virtual-device/mainline/x86-64	refs/tags/android-15.0.0_r32	8686f19c255c36095c0dcf087901a5a8f7a00750
 PASS-tip	kernel/prebuilts/mainline/arm64	https://android.googlesource.com/kernel/prebuilts/mainline/arm64	refs/tags/android-15.0.0_r32	49cdfc22db6be7a55ae951e522d5ecadf6293a90
 PASS-tip	kernel/prebuilts/mainline/x86_64	https://android.googlesource.com/kernel/prebuilts/mainline/x86-64	refs/tags/android-15.0.0_r32	51a4241eb8c63ce034bfcd798d8dff8eaa8325d0
-PASS-tip	kernel/samsung/tuna	https://github.com/Oichkatzelesfrettschen/kernel_omap	refs/heads/test/tuna-k34-22.2-daily	99deb513e5691580d7660efe661a27df69f29950
+PASS-tip	kernel/samsung/tuna	https://github.com/Oichkatzelesfrettschen/kernel_omap	refs/heads/test/tuna-k34-22.2-daily	146ed77ded7ef65276aa1841ff1771af6943d112
 PASS-tip	kernel/tests	https://android.googlesource.com/kernel/tests	refs/tags/android-15.0.0_r32	2f2c4c7ab4226c71756b9c31670392fdd6887c4f
 PASS-tip	libcore	https://android.googlesource.com/platform/libcore	refs/tags/android-15.0.0_r32	89a6322812dc8573315e60046e7959c50dad91d4
 PASS-tip	libnativehelper	https://android.googlesource.com/platform/libnativehelper	refs/tags/android-15.0.0_r32	0797b24ee566c78eb48500180cb4bf71f81c8aab
@@ -1106,7 +1106,7 @@ PASS-tip	trusty/device/nxp/imx7d	https://android.googlesource.com/trusty/device/
 PASS-tip	trusty/device/x86/generic-x86_64	https://android.googlesource.com/trusty/device/x86/generic-x86_64	refs/tags/android-15.0.0_r32	bae58876f77ac065ffd4e2dd6223c47d4e885cfc
 PASS-tip	trusty/hardware/nxp	https://android.googlesource.com/trusty/lk/nxp	refs/tags/android-15.0.0_r32	b7edfedaf3b4660d1d1b57087424bb56e5f59bde
 PASS-tip	trusty/host/common	https://android.googlesource.com/trusty/host/common	refs/tags/android-15.0.0_r32	42953a90183f28f2a18b4569993d0cd30a26ba37
-PASS-tip	trusty/kernel	https://android.googlesource.com/trusty/lk/trusty	refs/tags/android-15.0.0_r32	344aa361028b423587d4ef3fa52a23d194628137
+PASS-tip-noref	trusty/kernel	https://android.googlesource.com/trusty/lk/trusty	refs/heads/android15-qpr2-release	344aa361028b423587d4ef3fa52a23d194628137
 PASS-tip	trusty/user/app/authmgr	https://android.googlesource.com/trusty/app/authmgr	refs/tags/android-15.0.0_r32	dc3ac58f7053700c0cdf99b10a8b033b608fca50
 PASS-tip	trusty/user/app/avb	https://android.googlesource.com/trusty/app/avb	refs/tags/android-15.0.0_r32	860b13153d218ba96daf2151cf17c91a7534a0d5
 PASS-tip	trusty/user/app/cast-auth	https://android.googlesource.com/trusty/app/cast-auth	refs/tags/android-15.0.0_r32	c297ea28e9501f08daea3981cc2b2df6a6dca538
