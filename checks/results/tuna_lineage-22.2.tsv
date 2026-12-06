@@ -515,7 +515,7 @@ PASS-tip	external/setupdesign	https://android.googlesource.com/platform/external
 PASS-tip	external/sg3_utils	https://android.googlesource.com/platform/external/sg3_utils	refs/tags/android-15.0.0_r32	44704f698541f6367e81f991ef8bb54ccbf3fc18
 PASS-tip	external/shaderc/spirv-headers	https://android.googlesource.com/platform/external/shaderc/spirv-headers	refs/tags/android-15.0.0_r32	7febe9feb40df796f100384b8ea729b9c0489522
 PASS-tip	external/shflags	https://android.googlesource.com/platform/external/shflags	refs/tags/android-15.0.0_r32	63d4e48fb639f6414be0db9d718e3be2667e4fed
-PASS-tip	external/skia	https://github.com/LineageOS/android_external_skia	refs/heads/lineage-22.2	62ba81acfe53113740e0abe01f3976db400847ac
+PASS-tip	external/skia	https://github.com/Oichkatzelesfrettschen/android_external_skia	refs/heads/dev/tuna/lineage-22.2	d4f8e1661a2d5189e94c6ad1c81ed687ecc89d92
 PASS-tip	external/sl4a	https://android.googlesource.com/platform/external/sl4a	refs/tags/android-15.0.0_r32	456ef56af69dcf0481dd36cc45216c4002d72fa3
 PASS-tip	external/slf4j	https://android.googlesource.com/platform/external/slf4j	refs/tags/android-15.0.0_r32	d4cc4a21ff30dee54251e974d02850809c70b030
 PASS-tip	external/snakeyaml	https://android.googlesource.com/platform/external/snakeyaml	refs/tags/android-15.0.0_r32	ac2a7c1bf4e14d82f3bd566dcc2d76d5b42faf34
@@ -593,7 +593,7 @@ PASS-tip	external/zstd	https://github.com/LineageOS/android_external_zstd	refs/h
 PASS-tip	external/zucchini	https://android.googlesource.com/platform/external/zucchini	refs/tags/android-15.0.0_r32	a03ca8b91e029cd15055c20c78c2e087c84792e4
 PASS-tip	external/zxing	https://android.googlesource.com/platform/external/zxing	refs/tags/android-15.0.0_r32	513427e33d61bc67fc40bc261642ac0b2a686b45
 PASS-tip	frameworks/av	https://github.com/Oichkatzelesfrettschen/android_frameworks_av	refs/heads/dev/m8/lineage-22.2	f0a90efee7df93ada7847b387be53dd0d223a912
-PASS-tip	frameworks/base	https://github.com/Oichkatzelesfrettschen/android_frameworks_base	refs/heads/dev/tuna/lineage-22.2	e2147bb77d5936fce58e03238724f71cb033321c
+PASS-tip	frameworks/base	https://github.com/Oichkatzelesfrettschen/android_frameworks_base	refs/heads/dev/tuna/lineage-22.2	abfe5b506a7b7c274e9157f07d864dd91a24d5bc
 PASS-tip	frameworks/compile/libbcc	https://android.googlesource.com/platform/frameworks/compile/libbcc	refs/tags/android-15.0.0_r32	1eedafc5cabf3c5c7a45145bbb3d3dcc83ef94c7
 PASS-tip	frameworks/compile/mclinker	https://android.googlesource.com/platform/frameworks/compile/mclinker	refs/tags/android-15.0.0_r32	c1e57f3e06eb25292cbfa05255d4f922df5ce6c7
 PASS-tip	frameworks/compile/slang	https://android.googlesource.com/platform/frameworks/compile/slang	refs/tags/android-15.0.0_r32	2e9eaf2f4d7a0b70e8222b32ca7e7b47221cbddb
@@ -736,7 +736,7 @@ PASS-tip	hardware/st/secure_element	https://android.googlesource.com/platform/ha
 PASS-tip	hardware/st/secure_element2	https://android.googlesource.com/platform/hardware/st/secure_element2	refs/tags/android-15.0.0_r32	22b811b7a29d0e94e22bfcf407e3c04f07685c2f
 PASS-tip	hardware/synaptics/wlan	https://android.googlesource.com/platform/hardware/synaptics/wlan	refs/tags/android-15.0.0_r32	0c4eda443ab558916128318216e0e7a442878505
 PASS-tip	hardware/ti/am57x	https://android.googlesource.com/platform/hardware/ti/am57x	refs/tags/android-15.0.0_r32	051ca1565ae8fb7e8e23f0dbcd94460f5a9ad522
-PASS-tip	hardware/ti/omap4	https://github.com/Oichkatzelesfrettschen/android_hardware_ti_omap4	refs/heads/dev/tuna/lineage-22.2	d3a1b3927345c79419a7ba221807a96fdc849795
+PASS-tip	hardware/ti/omap4	https://github.com/Oichkatzelesfrettschen/android_hardware_ti_omap4	refs/heads/dev/tuna/lineage-22.2	75774e3fcb4ddd13b78212fbcfb974d7e64bd51b
 PASS-tip	kernel/configs	https://github.com/LineageOS/android_kernel_configs	refs/heads/lineage-22.2	f7355380929911406c35861f4feb1425c5f636f4
 PASS-tip	kernel/prebuilts/6.1/arm64	https://android.googlesource.com/kernel/prebuilts/6.1/arm64	refs/tags/android-15.0.0_r32	45f90b2e34f6cbc8a6c0c87c292e0b9d8873d20d
 PASS-tip	kernel/prebuilts/6.1/x86_64	https://android.googlesource.com/kernel/prebuilts/6.1/x86-64	refs/tags/android-15.0.0_r32	4d8767b0c0e4270d144369f9337dee58b85404ef
@@ -1000,7 +1000,7 @@ PASS-tip	system/bpfprogs	https://android.googlesource.com/platform/system/bpfpro
 PASS-tip	system/ca-certificates	https://android.googlesource.com/platform/system/ca-certificates	refs/tags/android-15.0.0_r32	5f1960b817e804064c27853d851f9c960428cbee
 PASS-tip	system/chre	https://github.com/LineageOS/android_system_chre	refs/heads/lineage-22.2	fc599b49d4a7103b7ede719bbf82c35996c1cb46
 PASS-tip	system/connectivity/wificond	https://android.googlesource.com/platform/system/connectivity/wificond	refs/tags/android-15.0.0_r32	4ca47f5e656fe90e5cd3e19ef3780181ba511a15
-PASS-tip	system/core	https://github.com/Oichkatzelesfrettschen/android_system_core	refs/heads/lineage-22.2	6a9aec171aebdeaf3a362bbe5229276e7088a09b
+PASS-tip	system/core	https://github.com/Oichkatzelesfrettschen/android_system_core	refs/heads/lineage-22.2	e4739494d428528ffd4d9e01335891e099388387
 PASS-tip	system/dmesgd	https://android.googlesource.com/platform/system/dmesgd	refs/tags/android-15.0.0_r32	325a5df984070639bfcfcc2d7b58a6181e21cf50
 PASS-tip	system/extras	https://github.com/LineageOS/android_system_extras	refs/heads/lineage-22.2	9bc2f38b4d1343b729d81c1394e1d21e1e92968a
 PASS-tip	system/gatekeeper	https://android.googlesource.com/platform/system/gatekeeper	refs/tags/android-15.0.0_r32	e582193eb076ba33b8e166dadabb22babbe4aebd

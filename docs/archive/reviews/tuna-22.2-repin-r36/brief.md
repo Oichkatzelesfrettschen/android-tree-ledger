@@ -1,0 +1,4 @@
+Read <local>/AGENTS.md first, then the repository's own AGENTS.md if present.
+Read-only review of the branch checked out in <checkout> against e4fcfb0c3cd38e7d672b8c175468f7177acc88aa: run `git -C <checkout> diff e4fcfb0c3cd38e7d672b8c175468f7177acc88aa...HEAD` and `git -C <checkout> log e4fcfb0c3cd38e7d672b8c175468f7177acc88aa..HEAD`.
+The change repins tuna 22.2 projects (external/skia to the android_external_skia fork at d4f8e16, frameworks/base abfe5b5, system/core e4739494, hardware/ti/omap4 75774e3) and adds verify_one.sh PASS-tip rows. Check every pin against the upstream branch named, row order, and that no local path, host or serial appears.
+Report: first line "VERDICT: approve | changes-requested". Then numbered findings, each with file:line, the defect, a concrete failure scenario, and severity (blocking / nit). Refute nothing you have not checked against the source. At most 800 words.
