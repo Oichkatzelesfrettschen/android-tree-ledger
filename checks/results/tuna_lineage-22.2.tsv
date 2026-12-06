@@ -45,7 +45,7 @@ PASS-tip	device/qcom/sepolicy_vndr/sm8650	https://github.com/LineageOS/android_d
 PASS-tip	device/qcom/sepolicy_vndr/sm8750	https://github.com/LineageOS/android_device_qcom_sepolicy_vndr	refs/heads/lineage-22.2-caf-sm8750	29adc09bb0c089d0441a24e07aa4e3a97a0ad2e0
 PASS-tip	device/sample	https://android.googlesource.com/device/sample	refs/tags/android-15.0.0_r32	c73d2a9548bdf9b8681aeb4f83c479fa5d880dd4
 PASS-tip	device/samsung/maguro	https://github.com/Oichkatzelesfrettschen/android_device_samsung_maguro	refs/heads/dev/tuna/lineage-22.2	9931c4ede857ffdd7e2d695e3bb4b298783e621a
-PASS-tip	device/samsung/tuna	https://github.com/Oichkatzelesfrettschen/android_device_samsung_tuna	refs/heads/dev/tuna/lineage-22.2	004e97c633b2b758d130e2f0578e99f368d8ea39
+PASS-tip	device/samsung/tuna	https://github.com/Oichkatzelesfrettschen/android_device_samsung_tuna	refs/heads/dev/tuna/lineage-22.2	1978c7f5f0fda43f9f7b6c039b7c4a99ec81f7fb
 PASS-tip	external/aac	https://android.googlesource.com/platform/external/aac	refs/tags/android-15.0.0_r32	e54365361535b070c2db7374cec45c159c7d0e7a
 PASS-tip	external/abseil-cpp	https://android.googlesource.com/platform/external/abseil-cpp	refs/tags/android-15.0.0_r32	9356374a3709195abf420251b3e825997ff56c0f
 PASS-tip	external/accessibility-test-framework	https://android.googlesource.com/platform/external/accessibility-test-framework	refs/tags/android-15.0.0_r32	24652f07b1b5a5b18a8d655a3a5543bcf39b475e
@@ -1000,7 +1000,7 @@ PASS-tip	system/bpfprogs	https://android.googlesource.com/platform/system/bpfpro
 PASS-tip	system/ca-certificates	https://android.googlesource.com/platform/system/ca-certificates	refs/tags/android-15.0.0_r32	5f1960b817e804064c27853d851f9c960428cbee
 PASS-tip	system/chre	https://github.com/LineageOS/android_system_chre	refs/heads/lineage-22.2	fc599b49d4a7103b7ede719bbf82c35996c1cb46
 PASS-tip	system/connectivity/wificond	https://android.googlesource.com/platform/system/connectivity/wificond	refs/tags/android-15.0.0_r32	4ca47f5e656fe90e5cd3e19ef3780181ba511a15
-PASS-tip	system/core	https://github.com/Oichkatzelesfrettschen/android_system_core	refs/heads/lineage-22.2	e4739494d428528ffd4d9e01335891e099388387
+PASS-tip	system/core	https://github.com/Oichkatzelesfrettschen/android_system_core	refs/heads/lineage-22.2	2fce7e2945f29f9566ddcfc95dd82f434d487e79
 PASS-tip	system/dmesgd	https://android.googlesource.com/platform/system/dmesgd	refs/tags/android-15.0.0_r32	325a5df984070639bfcfcc2d7b58a6181e21cf50
 PASS-tip	system/extras	https://github.com/LineageOS/android_system_extras	refs/heads/lineage-22.2	9bc2f38b4d1343b729d81c1394e1d21e1e92968a
 PASS-tip	system/gatekeeper	https://android.googlesource.com/platform/system/gatekeeper	refs/tags/android-15.0.0_r32	e582193eb076ba33b8e166dadabb22babbe4aebd
@@ -1030,7 +1030,7 @@ PASS-tip	system/memory/libion	https://android.googlesource.com/platform/system/m
 PASS-tip	system/memory/libmeminfo	https://android.googlesource.com/platform/system/memory/libmeminfo	refs/tags/android-15.0.0_r32	2feb2753642625daf9bc23516e25e24507dad662
 PASS-tip	system/memory/libmemtrack	https://android.googlesource.com/platform/system/memory/libmemtrack	refs/tags/android-15.0.0_r32	603637bdbb84ed0c45769369b7f157c3fce3bf2a
 PASS-tip	system/memory/libmemunreachable	https://android.googlesource.com/platform/system/memory/libmemunreachable	refs/tags/android-15.0.0_r32	221e14415a5a8c35de750881a23c2142f647c000
-PASS-tip	system/memory/lmkd	https://github.com/Oichkatzelesfrettschen/android_system_memory_lmkd	refs/heads/dev/m8/lineage-22.2	0dcb0e69a14f5f7a383223d28bbfdf250682b73d
+PASS-tip	system/memory/lmkd	https://github.com/Oichkatzelesfrettschen/android_system_memory_lmkd	refs/heads/dev/m8/lineage-22.2	4d82030b123d52803a510cce6154d7f2dbdf4de6
 PASS-tip	system/memory/mmd	https://android.googlesource.com/platform/system/memory/mmd	refs/tags/android-15.0.0_r32	b478de5bf71c8c7b67eb6768522ac03f53ec3cb0
 PASS-tip	system/netd	https://github.com/Oichkatzelesfrettschen/android_system_netd	refs/heads/lineage-22.2	da18b16b84dc7643a9d43fc825423a92fc797c02
 PASS-compare	system/nfc	https://github.com/LineageOS/android_system_nfc	refs/heads/lineage-22.2	eed435b6863ed15119257588981c99c23b0f27eb
