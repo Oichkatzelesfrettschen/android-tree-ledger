@@ -1,5 +1,5 @@
 source_tree	path	source_ref	owner_repository	pushed_ref	sha	verified
-tuna/lineage-22.2	device/samsung/tuna	HEAD	Oichkatzelesfrettschen/android_device_samsung_tuna	dev/tuna/lineage-22.2	004e97c633b2b758d130e2f0578e99f368d8ea39	ls-remote tip
+tuna/lineage-22.2	device/samsung/tuna	HEAD	Oichkatzelesfrettschen/android_device_samsung_tuna	dev/tuna/lineage-22.2	1978c7f5f0fda43f9f7b6c039b7c4a99ec81f7fb	ls-remote tip
 tuna/lineage-22.2	device/samsung/maguro	HEAD	Oichkatzelesfrettschen/android_device_samsung_maguro	dev/tuna/lineage-22.2	9931c4ede857ffdd7e2d695e3bb4b298783e621a	ls-remote tip
 tuna/lineage-22.2	hardware/ti/omap4	HEAD	Oichkatzelesfrettschen/android_hardware_ti_omap4	dev/tuna/lineage-22.2	75774e3fcb4ddd13b78212fbcfb974d7e64bd51b	ls-remote tip
 tuna/lineage-22.2	frameworks/native	topic/shared/lineage-22.2/gles-renderengine-select	Oichkatzelesfrettschen/android_frameworks_native	topic/shared/lineage-22.2/gles-renderengine-select	e82f244ef175dc34345f40d05f878a9192d54290	ls-remote tip
@@ -7,7 +7,8 @@ tuna/lineage-22.2	hardware/interfaces	topic/tuna/lineage-22.2/hwc2on1-client-tar
 tuna/lineage-22.2	system/sepolicy	topic/tuna/lineage-22.2/textrel-vendor-execmod	Oichkatzelesfrettschen/android_system_sepolicy	topic/tuna/lineage-22.2/textrel-vendor-execmod	10f5d6223fa9285ddc8959e72ef3ea806fe9c5ca	ls-remote tip
 tuna/lineage-22.2	kernel/samsung/tuna	test/tuna-k34-22.2-daily	Oichkatzelesfrettschen/kernel_omap	test/tuna-k34-22.2-daily	146ed77ded7ef65276aa1841ff1771af6943d112	ls-remote tip
 tuna/lineage-22.2	frameworks/base	HEAD	Oichkatzelesfrettschen/android_frameworks_base	dev/tuna/lineage-22.2	abfe5b506a7b7c274e9157f07d864dd91a24d5bc	ls-remote tip
-tuna/lineage-22.2	system/core	HEAD	Oichkatzelesfrettschen/android_system_core	lineage-22.2	e4739494d428528ffd4d9e01335891e099388387	ls-remote tip
+tuna/lineage-22.2	system/core	HEAD	Oichkatzelesfrettschen/android_system_core	lineage-22.2	2fce7e2945f29f9566ddcfc95dd82f434d487e79	ls-remote tip
+tuna/lineage-22.2	system/memory/lmkd	HEAD	Oichkatzelesfrettschen/android_system_memory_lmkd	dev/m8/lineage-22.2	4d82030b123d52803a510cce6154d7f2dbdf4de6	ls-remote tip
 tuna/lineage-22.2	external/skia	HEAD	Oichkatzelesfrettschen/android_external_skia	dev/tuna/lineage-22.2	d4f8e1661a2d5189e94c6ad1c81ed687ecc89d92	ls-remote tip
 tuna/lineage-22.2	frameworks/av	HEAD	Oichkatzelesfrettschen/android_frameworks_av	dev/m8/lineage-22.2	f0a90efee7df93ada7847b387be53dd0d223a912	ls-remote tip
 tuna/lineage-22.2	lineage-sdk	HEAD	Oichkatzelesfrettschen/android_lineage-sdk	dev/tuna/lineage-22.2	f0713d627a4a65fa2fab84f3b18d217ff0bab920	ls-remote tip
