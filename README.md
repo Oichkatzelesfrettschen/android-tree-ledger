@@ -7,6 +7,7 @@ This repository records how to recreate nine retired Android source trees from G
 - `devices/<device>/<track>/pinned.xml` is the tree's `repo manifest -r` output, rewritten for publication: relative remote URLs made absolute, the unused ssh remote dropped, and each project whose built HEAD was pushed pointed at the owner repository and its `dev/<device>/<track>` ref. Local manifests are already merged into it; `local_manifests/` keeps the originals for reference.
 - `devices/<device>/<track>/repos.tsv` lists every pushed ref of that tree: source path and branch, owner repository, pushed name and SHA.
 - `devices/<device>/<track>/patches/` holds uncommitted changes as `git diff` output (`<path>.patch`, with the base commit in `<path>.base`); `overlay/symlinks.txt` names untracked links into the shared `toolchains/` directory; `manifests-extra/` keeps manifest variants that were never committed.
+- `devices/tuna/lineage-22.2/fork-provenance.tsv` records the owner forks that `pinned.xml` names without a pushed-ref row: the local tree whose checkout holds each pinned SHA, and the GitHub comparison against the LineageOS branch of the same name.
 - `matrix.tsv` is the cross-repository view: owner repository, device, track, pushed ref, SHA, source tree, path and branch.
 - `standalone.tsv` lists the checkouts that sat beside the trees (device kernels, donor kernels, bullhead device repositories) with every ref, the live tip that holds it and its purpose.
 - `checks/` holds the verifier and its last results (`checks/results/<device>_<track>.tsv`).
