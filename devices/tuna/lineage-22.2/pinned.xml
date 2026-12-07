@@ -1195,7 +1195,7 @@
   <project name="trusty/vendor/google/aosp" remote="aosp" revision="02deab114b76b93c3f9ac6bb2b2abc1949808a57" upstream="refs/tags/android-15.0.0_r32" dest-branch="refs/tags/android-15.0.0_r32" groups="pdk,trusty">
     <copyfile src="lk_inc.mk" dest="lk_inc.mk" />
   </project>
-  <project name="android_device_samsung_tuna" path="device/samsung/tuna" remote="oich-ledger" revision="1978c7f5f0fda43f9f7b6c039b7c4a99ec81f7fb" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
+  <project name="android_device_samsung_tuna" path="device/samsung/tuna" remote="oich-ledger" revision="aa33b8724f2ee26808fe9342a31c99d0c8bb717c" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
   <project name="android_device_samsung_maguro" path="device/samsung/maguro" remote="oich-ledger" revision="9931c4ede857ffdd7e2d695e3bb4b298783e621a" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
   <project name="android_hardware_ti_omap4" path="hardware/ti/omap4" remote="oich-ledger" revision="75774e3fcb4ddd13b78212fbcfb974d7e64bd51b" upstream="refs/heads/dev/tuna/lineage-22.2" groups="local::tuna" />
   <project name="android_external_jhead" path="external/jhead" remote="oich" revision="27ecb75f03f8a6c1b1a2f2ff240e918d2cb78754" upstream="lineage-18.1" groups="local::tuna" />
