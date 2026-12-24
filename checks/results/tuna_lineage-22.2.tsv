@@ -45,7 +45,7 @@ PASS-tip	device/qcom/sepolicy_vndr/sm8650	https://github.com/LineageOS/android_d
 PASS-tip	device/qcom/sepolicy_vndr/sm8750	https://github.com/LineageOS/android_device_qcom_sepolicy_vndr	refs/heads/lineage-22.2-caf-sm8750	29adc09bb0c089d0441a24e07aa4e3a97a0ad2e0
 PASS-tip	device/sample	https://android.googlesource.com/device/sample	refs/tags/android-15.0.0_r32	c73d2a9548bdf9b8681aeb4f83c479fa5d880dd4
 PASS-tip	device/samsung/maguro	https://github.com/Oichkatzelesfrettschen/android_device_samsung_maguro	refs/heads/dev/tuna/lineage-22.2	9931c4ede857ffdd7e2d695e3bb4b298783e621a
-PASS-tip	device/samsung/tuna	https://github.com/Oichkatzelesfrettschen/android_device_samsung_tuna	refs/heads/dev/tuna/lineage-22.2	aa33b8724f2ee26808fe9342a31c99d0c8bb717c
+PASS-tip	device/samsung/tuna	https://github.com/Oichkatzelesfrettschen/android_device_samsung_tuna	refs/heads/dev/tuna/lineage-22.2	c141d80f9c9409690e5906db2652fbfd7527f6f5
 PASS-tip	external/AFLplusplus	https://android.googlesource.com/platform/external/AFLplusplus	refs/tags/android-15.0.0_r32	08b48e0b10e97b33e7b60c5b6e2243bd915777f2
 PASS-tip	external/ComputeLibrary	https://android.googlesource.com/platform/external/ComputeLibrary	refs/tags/android-15.0.0_r32	c217d954acce2dbc11938adb493fc0abd69584f3
 PASS-tip	external/FP16	https://android.googlesource.com/platform/external/FP16	refs/tags/android-15.0.0_r32	5f32b7105932ea8520a0e8811c640f936367d707
@@ -673,10 +673,10 @@ PASS-tip	hardware/qcom-caf/sdm660/audio	https://github.com/LineageOS/android_har
 PASS-tip	hardware/qcom-caf/sdm660/display	https://github.com/LineageOS/android_hardware_qcom_display	refs/heads/lineage-22.2-caf-sdm660	0ce1694ece44c596362d97c8f375fa7a861b7865
 PASS-tip	hardware/qcom-caf/sdm660/media	https://github.com/LineageOS/android_hardware_qcom_media	refs/heads/lineage-22.2-caf-sdm660	16a642622f6863637cc76e71906e95b1d0b7da73
 PASS-tip	hardware/qcom-caf/sdm845/audio	https://github.com/LineageOS/android_hardware_qcom_audio	refs/heads/lineage-22.2-caf-sdm845	d5ad5c133b7024606b0ab9a720265fd7f9f0e6b6
-PASS-tip	hardware/qcom-caf/sdm845/display	https://github.com/LineageOS/android_hardware_qcom_display	refs/heads/lineage-22.2-caf-sdm845	601faec098fd0eb5ad98bc323d62e5479417f623
+PASS-compare	hardware/qcom-caf/sdm845/display	https://github.com/LineageOS/android_hardware_qcom_display	refs/heads/lineage-22.2-caf-sdm845	601faec098fd0eb5ad98bc323d62e5479417f623
 PASS-tip	hardware/qcom-caf/sdm845/media	https://github.com/LineageOS/android_hardware_qcom_media	refs/heads/lineage-22.2-caf-sdm845	b25d89b25e9784d26545a59fe7b2e5c8aa01d3b9
 PASS-tip	hardware/qcom-caf/sm8150/audio	https://github.com/LineageOS/android_hardware_qcom_audio	refs/heads/lineage-22.2-caf-sm8150	73449d56afa87983cafa532170022eb53c06a4c4
-PASS-tip	hardware/qcom-caf/sm8150/display	https://github.com/LineageOS/android_hardware_qcom_display	refs/heads/lineage-22.2-caf-sm8150	80826de19407b9bd7f67a24d744fa2c2f0cdda66
+PASS-compare	hardware/qcom-caf/sm8150/display	https://github.com/LineageOS/android_hardware_qcom_display	refs/heads/lineage-22.2-caf-sm8150	80826de19407b9bd7f67a24d744fa2c2f0cdda66
 PASS-tip	hardware/qcom-caf/sm8150/media	https://github.com/LineageOS/android_hardware_qcom_media	refs/heads/lineage-22.2-caf-sm8150	be6283c5df0dd8ae1a9781034cf05ea884e84ba0
 PASS-tip	hardware/qcom-caf/sm8250/audio	https://github.com/LineageOS/android_hardware_qcom_audio	refs/heads/lineage-22.2-caf-sm8250	e408116f0fba4b6c53d6aaf6f2cd34507ccc0b8e
 PASS-tip	hardware/qcom-caf/sm8250/display	https://github.com/LineageOS/android_hardware_qcom_display	refs/heads/lineage-22.2-caf-sm8250	dde471bf3e0283abb0c49d43f602713a68031b9f
@@ -750,7 +750,7 @@ PASS-tip	kernel/prebuilts/common-modules/virtual-device/mainline/arm64	https://a
 PASS-tip	kernel/prebuilts/common-modules/virtual-device/mainline/x86-64	https://android.googlesource.com/kernel/prebuilts/common-modules/virtual-device/mainline/x86-64	refs/tags/android-15.0.0_r32	8686f19c255c36095c0dcf087901a5a8f7a00750
 PASS-tip	kernel/prebuilts/mainline/arm64	https://android.googlesource.com/kernel/prebuilts/mainline/arm64	refs/tags/android-15.0.0_r32	49cdfc22db6be7a55ae951e522d5ecadf6293a90
 PASS-tip	kernel/prebuilts/mainline/x86_64	https://android.googlesource.com/kernel/prebuilts/mainline/x86-64	refs/tags/android-15.0.0_r32	51a4241eb8c63ce034bfcd798d8dff8eaa8325d0
-PASS-tip	kernel/samsung/tuna	https://github.com/Oichkatzelesfrettschen/kernel_omap	refs/heads/test/tuna-k34-22.2-daily	146ed77ded7ef65276aa1841ff1771af6943d112
+PASS-tip	kernel/samsung/tuna	https://github.com/Oichkatzelesfrettschen/kernel_omap	refs/heads/test/tuna-k34-22.2-daily	9578596cf6b7b2f3e49cb51061bf6754b829bbda
 PASS-tip	kernel/tests	https://android.googlesource.com/kernel/tests	refs/tags/android-15.0.0_r32	2f2c4c7ab4226c71756b9c31670392fdd6887c4f
 PASS-tip	libcore	https://android.googlesource.com/platform/libcore	refs/tags/android-15.0.0_r32	89a6322812dc8573315e60046e7959c50dad91d4
 PASS-tip	libnativehelper	https://android.googlesource.com/platform/libnativehelper	refs/tags/android-15.0.0_r32	0797b24ee566c78eb48500180cb4bf71f81c8aab
